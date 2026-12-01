@@ -657,7 +657,7 @@ function team(T,el,c){T=T||{};const counts=A(T.counts),tot=counts.reduce((a,x)=>
 team(D.productTeam,'pteam','var(--p)');team(D.techTeam,'tteam','var(--g)');
 
 $('qs').innerHTML=A(D.questions).map((q,i)=>`<div class="q"><span class="big">${i+1}</span><div><p>“${h(q.q)}”</p><small>${h(q.why)}</small></div></div>`).join('')||none();
-$('prep').innerHTML=A(D.prep).map(p=>`<label class="ck"><input type="checkbox"><span><b>${h(p.t)}</b> — <span class="mute">${h(p.d)}</span></span></label>`).join('')||none();
+$('prep').innerHTML=A(D.prep).map(p=>`<div class="role-context-item"><b>${h(p.t)}</b> — <span class="mute">${h(p.d)}</span></div>`).join('')||none();
 
 const R=D.employeeReviews||{};
 $('emp').innerHTML=(R.headline?`<p style="margin:0 0 18px">${h(R.headline)}</p>`:'')+
